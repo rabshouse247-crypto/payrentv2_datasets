@@ -1,0 +1,762 @@
+id,recipient,message,status,created_at
+1,+639073569779,"Hi MARK, your rent of ₱3165.00 is due on 2025-12-21. – PayRent",Sent,2025-11-14 22:17:54.274139+00:00
+2,+639073569779,"Hi MARK CAUMBAN, your bill for Pad #7 is ready. Total amount due: ₱3165.00. Due date: 12/21/2025.",Sent,2025-11-14 22:17:55.882866+00:00
+3,+639073569779,"Hi MARK, your rent of ₱3165.00 is due on 2025-12-21. – PayRent",Sent,2025-11-14 22:27:37.424064+00:00
+4,+639073569779,"Hi MARK CAUMBAN, your bill for Pad #7 is ready. Total amount due: ₱3165.00. Due date: 12/21/2025.",Sent,2025-11-14 22:27:39.258560+00:00
+5,+639073569779,"Hi MARK, your rent of ₱3330.00 is due on 2025-12-21. – PayRent",Sent,2025-11-17 01:18:54.440493+00:00
+6,+639073569779,"Hi MARK CAUMBAN, your bill for Pad #7 is ready. Total amount due: ₱3330.00. Due date: 12/21/2025.",Sent,2025-11-17 01:19:03.006900+00:00
+7,+639553085253,"Hi ALAINA, your rent of ₱3165.00 is due on 2025-12-17. – PayRent",Sent,2025-11-17 01:23:57.589925+00:00
+8,+639553085253,"Hi ALAINA APOLINARIO, your bill for Pad #8 is ready. Total amount due: ₱3165.00. Due date: 12/17/2025.",Sent,2025-11-17 01:23:59.033110+00:00
+9,+639073569779,"Hi MARK, your rent of ₱3231.00 is due on 2025-12-21. – PayRent",Sent,2025-11-17 01:50:36.103306+00:00
+10,+639073569779,"Hi MARK CAUMBAN, your bill for Pad #7 is ready. Total amount due: ₱3231.00. Due date: 12/21/2025.",Sent,2025-11-17 01:50:37.693610+00:00
+11,+639553085253,"Hi ALAINA, your rent of ₱3099.00 is due on 2025-12-17. – PayRent",Sent,2025-11-17 01:58:02.551510+00:00
+12,+639553085253,"Hi ALAINA APOLINARIO, your bill for Pad #8 is ready. Total amount due: ₱3099.00. Due date: 12/17/2025.",Sent,2025-11-17 01:58:03.968775+00:00
+13,+639073569779,"Hi MARK, your rent of ₱3396.00 is due on 2025-12-21. – PayRent",Sent,2025-11-17 02:16:22.526045+00:00
+14,+639073569779,"Hi MARK CAUMBAN, your bill for Pad #7 is ready. Total amount due: ₱3396.00. Due date: 12/21/2025.",Sent,2025-11-17 02:16:24.012287+00:00
+15,+639766260545,"Hi ALAINA, your rent of ₱2191.00 is due on 2025-12-09. – PayRent",Sent,2025-11-19 05:24:35.369385+00:00
+16,+639766260545,"Hi ALAINA APOLINARIO, your bill for Pad #6 is ready. Total amount due: ₱2191.00. Due date: 12/9/2025.",Sent,2025-11-19 05:24:37.025939+00:00
+17,+639073569779,"Hi MARK, your rent of ₱3330.00 is due on 2025-12-21. – PayRent",Sent,2025-11-19 06:51:19.740441+00:00
+18,+639073569779,"Hi MARK CAUMBAN, your bill for Pad #7 is ready. Total amount due: ₱3330.00. Due date: 12/21/2025.",Sent,2025-11-19 06:51:21.537011+00:00
+19,+639073569779,"Monthly Rent : ₱3000.00
+Water Previous Reading: —
+Water Current Reading: 12
+Water Bill: ₱252.00
+Electricity Previous Reading: —
+Electricity Current Reading: 12
+Electricity Bill: ₱144.00",Sent,2025-11-19 07:10:32.938999+00:00
+20,+639073569779,"Hello MARK CAUMBAN, your billing for this month is here:
+
+Monthly Rent : ₱3000.00
+Water Previous Reading: —
+Water Current Reading: 13
+Water Consumed: 13.00 cu.m
+Water Bill: ₱273.00
+
+Electricity Previous Reading: —
+Electricity Current Reading: 13
+Electricity Consumed: 13.00 kWh
+Electricity Bill: ₱156.00
+
+Total billing to be paid: ₱3429.00
+
+Your billing is due on 12/21/2025. Please pay as soon as possible.
+
+-RABSHouse",Sent,2025-11-19 07:41:13.567379+00:00
+21,+639073569779,"Hello MARK CAUMBAN, your billing for this month is here:
+
+Monthly Rent : ₱3000.00
+Water Previous Reading: 111.00
+Water Current Reading: 000120
+Water Consumed: 9.00 cu.m
+Water Bill: ₱189.00
+
+Electricity Previous Reading: 111.00
+Electricity Current Reading: 000120
+Electricity Consumed: 9.00 kWh
+Electricity Bill: ₱108.00
+
+Total billing to be paid: ₱3297.00
+
+Your billing is due on 12/21/2025. Please pay as soon as possible.
+
+-RABSHouse",Sent,2025-11-19 08:22:13.965683+00:00
+22,+639766260545,"Hello ALAINA APOLINARIO, your billing for this month is here:
+
+Monthly Rent : ₱3000.00
+Water Previous Reading: 1.00
+Water Current Reading: 4
+Water Consumed: 3.00 cu.m
+Water Bill: ₱63.00
+
+Electricity Previous Reading: 1.00
+Electricity Current Reading: 4
+Electricity Consumed: 3.00 kWh
+Electricity Bill: ₱36.00
+
+Total billing to be paid: ₱3099.00
+
+Your billing is due on 12/19/2025. Please pay as soon as possible.
+
+-RABSHouse",Sent,2025-11-19 08:26:31.353546+00:00
+23,+639777888999,Reminder: Your monthly bill is available. Total: ₱5120.00. Due: 2025-12-11. [Ref:R4-3m],Sent,2025-11-19 08:38:41.148166+00:00
+24,+639766260545,Reminder: Your monthly bill is available. Total: ₱2191.00. Due: 2025-12-09. [Ref:R18-3m],Sent,2025-11-19 08:38:42.289880+00:00
+25,+639073569779,Reminder: Your monthly bill is available. Total: ₱3297.00. Due: 2025-12-21. [Ref:R22-3m],Sent,2025-11-19 08:38:43.551735+00:00
+26,+639766260545,Reminder: Your monthly bill is available. Total: ₱3099.00. Due: 2025-12-19. [Ref:R23-3m],Sent,2025-11-19 08:38:44.506029+00:00
+27,+639766260545,"Hello ALAINA APOLINARIO, your billing for Pad #8 this month is here:
+
+Monthly Rent : ₱3000.00
+Water Previous Reading: 4.00
+Water Current Reading: 10
+Water Consumed: 6.00 cu.m
+Water Bill: ₱126.00
+
+Electricity Previous Reading: 4.00
+Electricity Current Reading: 10
+Electricity Consumed: 6.00 kWh
+Electricity Bill: ₱72.00
+
+Total billing to be paid: ₱3198.00
+
+Your billing is due on 12/19/2025. Please pay as soon as possible.
+
+-RABSHouse",Sent,2025-11-19 08:41:45.065534+00:00
+28,+639766260545,"[TEST] You are 5 days due, please pay your rent as soon as possible, thank you!",Sent,2025-11-19 08:49:53.580125+00:00
+29,+639766260545,"[TEST] You are 10 days due, please pay your rent as soon as possible, thank you!",Sent,2025-11-19 08:51:00.311294+00:00
+30,+639766260545,[TEST] You are 15 days due. You have failed to settle the rent payment; you will be removed from the room.,Sent,2025-11-19 08:51:29.256605+00:00
+31,+639766260545,"[TEST] You are 5 days due, please pay your rent as soon as possible, thank you!",Sent,2025-11-19 08:56:19.433197+00:00
+32,+639073569779,"[TEST] You are 10 days due, please pay your rent as soon as possible, thank you!",Sent,2025-11-21 05:37:40.036562+00:00
+33,+639073569779,[TEST] You are 15 days due. You have failed to settle the rent payment; you will be removed from the room.,Sent,2025-11-21 05:38:30.642362+00:00
+34,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 111
+Water Current Reading: 120
+Water Consumed: 9.00 cu.m
+Water Bill: ₱189.00
+
+Electricity Previous Reading: 111
+Electricity Current Reading: 120
+Electricity Consumed: 9.00 kWh
+Electricity Bill: ₱108.00
+
+Total billing to be paid: ₱3,297.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-11-21 07:23:04.076493+00:00
+35,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 120
+Water Current Reading: 130
+Water Consumed: 10.00 cu.m
+Water Bill: ₱210.00
+
+Electricity Previous Reading: 120
+Electricity Current Reading: 130
+Electricity Consumed: 10.00 kWh
+Electricity Bill: ₱120.00
+
+Total billing to be paid: ₱3,330.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-11-21 15:35:41.590985+00:00
+36,+639766260545,"Hello ALAINA APOLINARIO, your billing for Pad #9 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 123
+Water Current Reading: 130
+Water Consumed: 7.00 cu.m
+Water Bill: ₱147.00
+
+Electricity Previous Reading: 123
+Electricity Current Reading: 140
+Electricity Consumed: 17.00 kWh
+Electricity Bill: ₱204.00
+
+Total billing to be paid: ₱3,351.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-11-22 03:06:10.781253+00:00
+37,+639766260545,"[TEST:pre5] Hello ALAINA, your rent is due in 5 days. Please settle it as soon as possible. Thank you!",Sent,2025-11-22 03:07:23.482909+00:00
+38,+639766260545,"Hello ALAINA, your rent is due in 5 days. Please settle it as soon as possible. Thank you!",Sent,2025-11-22 03:12:13.946518+00:00
+39,+639766260545,"Hello ALAINA, your rent is due today. Please settle it as soon as possible. Thank you!",Sent,2025-11-22 03:13:10.989937+00:00
+40,+639766260545,"Hello ALAINA, your rent is 5 days overdue. Please settle it as soon as possible. Thank you!",Sent,2025-11-22 03:14:43.230209+00:00
+41,+639766260545,"Hello ALAINA, your rent is 10 days overdue. A 10% late penalty has been added. Please settle it as soon as possible. Thank you! New total: ₱3,686.10 (Base ₱3,351.00 + Penalty ₱335.10).",Sent,2025-11-22 03:14:51.287156+00:00
+42,+639766260545,"Hello ALAINA, your rent is 15 days overdue. You have failed to settle payment; please vacate the room as soon as possible. Thank you!",Sent,2025-11-22 03:15:01.572343+00:00
+43,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 130
+Water Current Reading: 143
+Water Consumed: 13.00 cu.m
+Water Bill: ₱273.00
+
+Electricity Previous Reading: 130
+Electricity Current Reading: 151
+Electricity Consumed: 21.00 kWh
+Electricity Bill: ₱252.00
+
+Total billing to be paid: ₱3,525.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-11-28 19:41:12.898230+00:00
+44,+639777888999,"Hello MEOW MEOW, your billing for Pad #1 this month is here:
+
+Monthly Rent : ₱5,000.00
+Water Previous Reading: 1
+Water Current Reading: 12
+Water Consumed: 11.00 cu.m
+Water Bill: ₱231.00
+
+Electricity Previous Reading: 1
+Electricity Current Reading: 143
+Electricity Consumed: 142.00 kWh
+Electricity Bill: ₱1,704.00
+
+Total billing to be paid: ₱7,435.00
+
+Your billing is due on 12/11/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 05:06:09.040480+00:00
+45,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 143
+Water Current Reading: 151
+Water Consumed: 8.00 cu.m
+Water Bill: ₱168.00
+
+Electricity Previous Reading: 151
+Electricity Current Reading: 191
+Electricity Consumed: 40.00 kWh
+Electricity Bill: ₱480.00
+
+Total billing to be paid: ₱3,648.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 11:07:34.142164+00:00
+46,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 151
+Water Current Reading: 161
+Water Consumed: 10.00 cu.m
+Water Bill: ₱210.00
+
+Electricity Previous Reading: 191
+Electricity Current Reading: 243
+Electricity Consumed: 52.00 kWh
+Electricity Bill: ₱624.00
+
+Total billing to be paid: ₱3,834.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 11:20:00.254181+00:00
+47,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 161
+Water Current Reading: 171
+Water Consumed: 10.00 cu.m
+Water Bill: ₱210.00
+
+Electricity Previous Reading: 243
+Electricity Current Reading: 252
+Electricity Consumed: 9.00 kWh
+Electricity Bill: ₱108.00
+
+Total billing to be paid: ₱3,318.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 12:16:39.368896+00:00
+48,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #3 this month is here:
+
+Monthly Rent : ₱1.00
+Water Previous Reading: 1
+Water Current Reading: 12
+Water Consumed: 11.00 cu.m
+Water Bill: ₱231.00
+
+Electricity Previous Reading: 1
+Electricity Current Reading: 12
+Electricity Consumed: 11.00 kWh
+Electricity Bill: ₱132.00
+
+Total billing to be paid: ₱364.10
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 12:29:12.672588+00:00
+49,+639766260545,"Hello MARK CAUMBAN, your billing for Pad #3 this month is here:
+
+Monthly Rent : ₱1.00
+Water Previous Reading: 1
+Water Current Reading: 12
+Water Consumed: 11.00 cu.m
+Water Bill: ₱231.00
+
+Electricity Previous Reading: 1
+Electricity Current Reading: 12
+Electricity Consumed: 11.00 kWh
+Electricity Bill: ₱132.00
+
+Total billing to be paid: ₱364.10
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 12:29:12.674918+00:00
+50,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #3 this month is here:
+
+Monthly Rent : ₱1.00
+Water Previous Reading: 12
+Water Current Reading: 23
+Water Consumed: 11.00 cu.m
+Water Bill: ₱231.00
+
+Electricity Previous Reading: 12
+Electricity Current Reading: 23
+Electricity Consumed: 11.00 kWh
+Electricity Bill: ₱132.00
+
+Total billing to be paid: ₱364.10
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 12:42:27.044805+00:00
+51,+639766260545,"Hello MARK CAUMBAN, your billing for Pad #3 this month is here:
+
+Monthly Rent : ₱1.00
+Water Previous Reading: 12
+Water Current Reading: 23
+Water Consumed: 11.00 cu.m
+Water Bill: ₱231.00
+
+Electricity Previous Reading: 12
+Electricity Current Reading: 23
+Electricity Consumed: 11.00 kWh
+Electricity Bill: ₱132.00
+
+Total billing to be paid: ₱364.10
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 12:42:27.051798+00:00
+52,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 171
+Water Current Reading: 181
+Water Consumed: 10.00 cu.m
+Water Bill: ₱210.00
+
+Electricity Previous Reading: 252
+Electricity Current Reading: 282
+Electricity Consumed: 30.00 kWh
+Electricity Bill: ₱360.00
+
+Total billing to be paid: ₱3,570.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 12:50:13.010647+00:00
+53,+639766260545,"Hello ALAINA APOLINARIO, your billing for Pad #3 this month is here:
+
+Monthly Rent : ₱1.00
+Water Previous Reading: 23
+Water Current Reading: 55
+Water Consumed: 32.00 cu.m
+Water Bill: ₱672.00
+
+Electricity Previous Reading: 23
+Electricity Current Reading: 55
+Electricity Consumed: 32.00 kWh
+Electricity Bill: ₱384.00
+
+Total billing to be paid: ₱1,057.10
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 13:23:03.624740+00:00
+54,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #3 this month is here:
+
+Monthly Rent : ₱1.00
+Water Previous Reading: 23
+Water Current Reading: 55
+Water Consumed: 32.00 cu.m
+Water Bill: ₱672.00
+
+Electricity Previous Reading: 23
+Electricity Current Reading: 55
+Electricity Consumed: 32.00 kWh
+Electricity Bill: ₱384.00
+
+Total billing to be paid: ₱1,057.10
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 13:23:03.705997+00:00
+55,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 181
+Water Current Reading: 191
+Water Consumed: 10.00 cu.m
+Water Bill: ₱210.00
+
+Electricity Previous Reading: 282
+Electricity Current Reading: 292
+Electricity Consumed: 10.00 kWh
+Electricity Bill: ₱120.00
+
+Total billing to be paid: ₱3,330.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 13:31:16.809438+00:00
+56,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 191
+Water Current Reading: 202
+Water Consumed: 11.00 cu.m
+Water Bill: ₱231.00
+
+Electricity Previous Reading: 292
+Electricity Current Reading: 303
+Electricity Consumed: 11.00 kWh
+Electricity Bill: ₱132.00
+
+Total billing to be paid: ₱3,363.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 20:43:19.038378+00:00
+57,+639998887776,"Hello ARTHUR NERY, your billing for Pad #1 this month is here:
+
+Monthly Rent : ₱1,500.00
+Water Previous Reading: —
+Water Current Reading: 123
+Water Consumed: 123.00 cu.m
+Water Bill: ₱2,583.00
+
+Electricity Previous Reading: —
+Electricity Current Reading: 123
+Electricity Consumed: 123.00 kWh
+Electricity Bill: ₱1,476.00
+
+Total billing to be paid: ₱5,709.00
+
+Your billing is due on 11/23/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-02 20:51:32.684490+00:00
+58,+639766260545,"Hello ALAINA APOLINARIO, your billing for Pad #8 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 10
+Water Current Reading: 25
+Water Consumed: 15.00 cu.m
+Water Bill: ₱315.00
+
+Electricity Previous Reading: 10
+Electricity Current Reading: 25
+Electricity Consumed: 15.00 kWh
+Electricity Bill: ₱180.00
+
+Total billing to be paid: ₱3,495.00
+
+Your billing is due on 12/19/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-04 22:24:34.244236+00:00
+59,+639073569779,"Hello MARK, your rent is due in 5 days. Please settle it as soon as possible. Thank you!",Sent,2025-12-09 16:00:00.256473+00:00
+60,+639777888999,"Hello MEOW, your rent is 5 days overdue. Please settle it as soon as possible. Thank you!",Sent,2025-12-09 18:19:09.530498+00:00
+61,+639073569779,"Hello MARK, your rent is 10 days overdue. A 10% late penalty has been added. Please settle it as soon as possible. Thank you! New total: ₱3,626.70 (Base ₱3,297.00 + Penalty ₱329.70).",Sent,2025-12-09 18:20:10.725209+00:00
+62,+639073569779,"Hello MARK, your rent is due in 5 days. Please settle it as soon as possible. Thank you!",Sent,2025-12-09 18:21:18.287455+00:00
+63,+639073569779,"Hello MARK, your rent is 10 days overdue. A 10% late penalty has been added. Please settle it as soon as possible. Thank you! New total: ₱3,626.70 (Base ₱3,297.00 + Penalty ₱329.70).",Sent,2025-12-09 18:40:52.869215+00:00
+64,+639777888999,"Hello MEOW, your rent is 5 days overdue. Please settle it as soon as possible. Thank you!",Sent,2025-12-09 18:41:09.838285+00:00
+65,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 202
+Water Current Reading: 222
+Water Consumed: 20.00 cu.m
+Water Bill: ₱320.00
+
+Electricity Previous Reading: 303
+Electricity Current Reading: 333
+Electricity Consumed: 30.00 kWh
+Electricity Bill: ₱360.00
+
+Total billing to be paid: ₱3,680.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-09 18:42:21.406388+00:00
+66,+639073569779,"Hello MARK, your rent is 10 days overdue. A 10% late penalty has been added. Please settle it as soon as possible. Thank you! New total: ₱3,626.70 (Base ₱3,297.00 + Penalty ₱329.70).",Sent,2025-12-09 18:43:21.958490+00:00
+67,+639073569779,"Hello MARK, your rent is 10 days overdue. A 10% late penalty has been added. Please settle it as soon as possible. Thank you! New total: ₱3,626.70 (Base ₱3,297.00 + Penalty ₱329.70).",Sent,2025-12-09 18:50:58.496883+00:00
+68,+639073569779,"Hello MARK, your rent is 10 days overdue. A 10% late penalty has been added. Please settle it as soon as possible. Thank you! New total: ₱3,626.70 (Base ₱3,297.00 + Penalty ₱329.70).",Sent,2025-12-09 19:00:36.509027+00:00
+69,+639777888999,"Hello MEOW, your rent is 10 days overdue. A 10% late penalty has been added. Please settle it as soon as possible. Thank you! New total: ₱5,632.00 (Base ₱5,120.00 + Penalty ₱512.00).",Sent,2025-12-09 19:05:23.974345+00:00
+70,+639111222333,"Hello ROB DENIEL, your billing for Pad #10 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 111
+Water Current Reading: 122
+Water Consumed: 11.00 cu.m
+Water Bill: ₱176.00
+
+Electricity Previous Reading: 111
+Electricity Current Reading: 122
+Electricity Consumed: 11.00 kWh
+Electricity Bill: ₱132.00
+
+Total billing to be paid: ₱3,308.00
+
+Your billing is due on 1/9/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-09 19:24:29.053558+00:00
+71,+639073569779,"Hello ART KING, your billing for Pad #10 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 111
+Water Current Reading: 122
+Water Consumed: 11.00 cu.m
+Water Bill: ₱176.00
+
+Electricity Previous Reading: 111
+Electricity Current Reading: 122
+Electricity Consumed: 11.00 kWh
+Electricity Bill: ₱132.00
+
+Total billing to be paid: ₱3,308.00
+
+Your billing is due on 1/9/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-09 19:24:29.054514+00:00
+72,+639073569779,"Hello ART KING, your billing for Pad #10 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 122
+Water Current Reading: 144
+Water Consumed: 22.00 cu.m
+Water Bill: ₱352.00
+
+Electricity Previous Reading: 122
+Electricity Current Reading: 144
+Electricity Consumed: 22.00 kWh
+Electricity Bill: ₱264.00
+
+Total billing to be paid: ₱3,616.00
+
+Your billing is due on 1/9/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-09 19:34:35.248897+00:00
+73,+639111222333,"Hello ROB DENIEL, your billing for Pad #10 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 122
+Water Current Reading: 144
+Water Consumed: 22.00 cu.m
+Water Bill: ₱352.00
+
+Electricity Previous Reading: 122
+Electricity Current Reading: 144
+Electricity Consumed: 22.00 kWh
+Electricity Bill: ₱264.00
+
+Total billing to be paid: ₱3,616.00
+
+Your billing is due on 1/9/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-09 19:34:35.250090+00:00
+74,+639073569779,"Hello KEKEN NEKEK, your billing for Pad #4 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 123
+Water Current Reading: 144
+Water Consumed: 21.00 cu.m
+Water Bill: ₱336.00
+
+Electricity Previous Reading: 123
+Electricity Current Reading: 144
+Electricity Consumed: 21.00 kWh
+Electricity Bill: ₱252.00
+
+Total billing to be paid: ₱3,588.00
+
+Your billing is due on 1/9/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-09 19:48:46.371886+00:00
+75,+639073569779,"Hello KEKEN, your rent is due in 5 days. Please settle it as soon as possible. Thank you!",Sent,2025-12-09 19:50:48.224686+00:00
+76,+639073569779,"Hello NIKE GREEN, your billing for Pad #10 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 123
+Water Current Reading: 155
+Water Consumed: 32.00 cu.m
+Water Bill: ₱512.00
+
+Electricity Previous Reading: 123
+Electricity Current Reading: 166
+Electricity Consumed: 43.00 kWh
+Electricity Bill: ₱516.00
+
+Total billing to be paid: ₱4,028.00
+
+Your billing is due on 1/9/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-09 20:11:40.371551+00:00
+77,+639073569779,"Hello KINE ORANGE, your billing for Pad #9 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 111
+Water Current Reading: 177
+Water Consumed: 66.00 cu.m
+Water Bill: ₱1,056.00
+
+Electricity Previous Reading: 111
+Electricity Current Reading: 188
+Electricity Consumed: 77.00 kWh
+Electricity Bill: ₱924.00
+
+Total billing to be paid: ₱4,980.00
+
+Your billing is due on 2/14/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-09 20:15:29.912858+00:00
+78,+639073569779,"Hello KINE, your rent is due in 5 days. Please settle it as soon as possible. Thank you!",Sent,2025-12-09 20:17:25.579450+00:00
+79,+639073569779,"Hello KINE, your rent is due today. Please settle it as soon as possible. Thank you!",Sent,2025-12-09 20:18:02.352967+00:00
+80,+639073569779,"Hello KINE, your rent is 5 days overdue. Please settle it as soon as possible. Thank you!",Sent,2025-12-09 20:18:29.975662+00:00
+81,+639073569779,"Hello KINE, your rent is 10 days overdue. A 10% late penalty has been added. Please settle it as soon as possible. Thank you! New total: ₱5,478.00 (Base ₱4,980.00 + Penalty ₱498.00).",Sent,2025-12-09 20:19:04.169289+00:00
+82,+639073569779,"Hello KINE, your rent is 15 days overdue. You have failed to settle payment; please vacate the room as soon as possible. Thank you!",Sent,2025-12-09 20:20:02.716568+00:00
+83,+639073569779,"Hello BIKE WHITE, your billing for Pad #11 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 111
+Water Current Reading: 144
+Water Consumed: 33.00 cu.m
+Water Bill: ₱528.00
+
+Electricity Previous Reading: 111
+Electricity Current Reading: 188
+Electricity Consumed: 77.00 kWh
+Electricity Bill: ₱924.00
+
+Total billing to be paid: ₱4,452.00
+
+Your billing is due on 1/9/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-09 20:25:48.241878+00:00
+84,+639766260545,"Hello ALAINA APOLINARIO, your billing for Pad #6 this month is here:
+
+Monthly Rent : ₱1,111.00
+Water Previous Reading: —
+Water Current Reading: 20
+Water Consumed: 20.00 cu.m
+Water Bill: ₱240.00
+
+Electricity Previous Reading: —
+Electricity Current Reading: 25
+Electricity Consumed: 25.00 kWh
+Electricity Bill: ₱425.00
+
+Total billing to be paid: ₱1,887.10
+
+Your billing is due on 12/9/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-16 05:05:36.743182+00:00
+85,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #3 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 123
+Water Current Reading: 143
+Water Consumed: 20.00 cu.m
+Water Bill: ₱320.00
+
+Electricity Previous Reading: 123
+Electricity Current Reading: 171
+Electricity Consumed: 48.00 kWh
+Electricity Bill: ₱576.00
+
+Total billing to be paid: ₱3,896.00
+
+Your billing is due on 1/17/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-17 16:47:14.187266+00:00
+86,+639073569779,"Hello MARK CAUMBAN, your billing for Pad #7 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 222
+Water Current Reading: 251
+Water Consumed: 29.00 cu.m
+Water Bill: ₱464.00
+
+Electricity Previous Reading: 333
+Electricity Current Reading: 444
+Electricity Consumed: 111.00 kWh
+Electricity Bill: ₱1,332.00
+
+Total billing to be paid: ₱4,796.00
+
+Your billing is due on 12/21/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-17 23:05:14.197998+00:00
+87,+639073569779,"Hello MARK, your rent is due in 5 days. Please settle it as soon as possible. Thank you!",Sent,2025-12-17 23:06:55.241723+00:00
+88,+639073569779,"Hello MARK, your rent is due in 5 days. Please settle it as soon as possible. Thank you!",Sent,2025-12-17 23:13:39.845135+00:00
+89,+639706858417,"Hello JUDE JIMOYA, your billing for Pad #1 this month is here:
+
+Monthly Rent : ₱5,000.00
+Water Previous Reading: 12
+Water Current Reading: 21
+Water Consumed: 9.00 cu.m
+Water Bill: ₱144.00
+
+Electricity Previous Reading: 143
+Electricity Current Reading: 191
+Electricity Consumed: 48.00 kWh
+Electricity Bill: ₱576.00
+
+Total billing to be paid: ₱6,220.00
+
+Your billing is due on 12/11/2025. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-17 23:38:06.797019+00:00
+90,+639766260545,"Hello ALAINA APOLINARIO, your billing for Pad #3 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 55
+Water Current Reading: 66
+Water Consumed: 11.00 cu.m
+Water Bill: ₱176.00
+
+Electricity Previous Reading: 55
+Electricity Current Reading: 66
+Electricity Consumed: 11.00 kWh
+Electricity Bill: ₱132.00
+
+Total billing to be paid: ₱3,608.00
+
+Your billing is due on 1/17/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-17 23:41:55.052078+00:00
+91,+639998887776,"Hello ARTHUR NERY, your billing for Pad #1 this month is here:
+
+Monthly Rent : ₱3,000.00
+Water Previous Reading: 123
+Water Current Reading: 144
+Water Consumed: 21.00 cu.m
+Water Bill: ₱336.00
+
+Electricity Previous Reading: 123
+Electricity Current Reading: 194
+Electricity Consumed: 71.00 kWh
+Electricity Bill: ₱852.00
+
+Total billing to be paid: ₱4,188.00
+
+Your billing is due on 1/17/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-17 23:47:03.173027+00:00
+92,+639706858417,"Hello JUDE JIMOYA, your billing for Pad #1 this month is here:
+
+Monthly Rent : ₱2,500.00
+Water Previous Reading: 123
+Water Current Reading: 141
+Water Consumed: 18.00 cu.m
+Water Bill: ₱288.00
+
+Electricity Previous Reading: 123
+Electricity Current Reading: 141
+Electricity Consumed: 18.00 kWh
+Electricity Bill: ₱216.00
+
+Total billing to be paid: ₱3,004.00
+
+Your billing is due on 1/17/2026. Please settle your bill as soon as possible.
+
+-RABSHouse",Sent,2025-12-18 02:01:23.064472+00:00
